@@ -1,0 +1,28 @@
+BauBo Note — 使用说明
+=====================
+
+【启动方法】
+双击「启动BauBoNote.command」即可
+
+【首次使用】
+1. 双击启动脚本
+2. 弹出窗口，填入 Mistral API Key
+   获取地址：https://console.mistral.ai
+3. 再填入 DeepSeek API Key  
+   获取地址：https://platform.deepseek.com
+4. 浏览器自动打开应用
+
+【之后每次使用】
+直接双击「启动BauBoNote.command」
+浏览器会自动打开 http://localhost:3000
+
+【停止应用】
+点击弹出窗口中的「停止服务」按钮
+
+【重置 API Key】
+双击「重置APIKey.command」
+
+【如果双击没反应】
+打开「终端」，输入以下命令后按回车：
+chmod +x ~/Downloads/baubo-note-easy/*.command
+然后再双击即可。
